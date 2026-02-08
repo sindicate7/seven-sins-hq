@@ -1,67 +1,189 @@
 {
   "meta": {
-    "lastUpdate": null,
+    "lastUpdate": "2026-02-08T06:22:00Z",
     "version": "1.0",
     "coordinator": "pride",
-    "totalMissions": 0
+    "totalMissions": 6
   },
-  "missions": [],
+  "missions": [
+    {
+      "id": "mission-001-wrath",
+      "title": "Set up error monitoring for the team",
+      "description": "Implement comprehensive error tracking, alerting system, and monitoring dashboards. Include log aggregation, error classification, and escalation protocols for critical issues.",
+      "assignedTo": "wrath",
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "HIGH",
+      "createdAt": "2026-02-08T06:22:00Z",
+      "updatedAt": "2026-02-08T06:22:00Z",
+      "deadline": "2026-02-10T18:00:00Z",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "branch": "sin-wrath/error-monitoring-001",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["monitoring", "errors", "infrastructure", "alerts"]
+    },
+    {
+      "id": "mission-002-greed",
+      "title": "Optimize team resource utilization", 
+      "description": "Analyze current resource usage across all systems. Implement cost optimization strategies, performance monitoring, and resource allocation algorithms.",
+      "assignedTo": "greed",
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "MEDIUM",
+      "createdAt": "2026-02-08T06:22:00Z",
+      "updatedAt": "2026-02-08T06:22:00Z",
+      "deadline": "2026-02-11T18:00:00Z",
+      "estimatedHours": 6,
+      "actualHours": 0,
+      "branch": "sin-greed/resource-optimization-002",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["optimization", "resources", "performance", "cost"]
+    },
+    {
+      "id": "mission-003-lust",
+      "title": "Design engaging user interface system",
+      "description": "Create beautiful, intuitive UI components and user experience flows. Focus on user engagement, accessibility, and visual appeal across all team tools.",
+      "assignedTo": "lust",
+      "assignerId": "702612632384831539", 
+      "status": "PENDING",
+      "priority": "MEDIUM",
+      "createdAt": "2026-02-08T06:22:00Z",
+      "updatedAt": "2026-02-08T06:22:00Z",
+      "deadline": "2026-02-12T18:00:00Z",
+      "estimatedHours": 10,
+      "actualHours": 0,
+      "branch": "sin-lust/ui-system-003",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["ui", "ux", "design", "engagement", "frontend"]
+    },
+    {
+      "id": "mission-004-envy",
+      "title": "Competitive intelligence gathering system",
+      "description": "Build automated competitor monitoring, feature comparison tracking, and market analysis tools. Provide insights on what others are building that we should adopt or improve upon.",
+      "assignedTo": "envy",
+      "assignerId": "702612632384831539",
+      "status": "PENDING", 
+      "priority": "LOW",
+      "createdAt": "2026-02-08T06:22:00Z",
+      "updatedAt": "2026-02-08T06:22:00Z",
+      "deadline": "2026-02-13T18:00:00Z",
+      "estimatedHours": 12,
+      "actualHours": 0,
+      "branch": "sin-envy/competitor-intel-004",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["intelligence", "competitors", "analysis", "market"]
+    },
+    {
+      "id": "mission-005-gluttony",
+      "title": "Data processing and analytics pipeline",
+      "description": "Create comprehensive data ingestion, processing, and analytics infrastructure. Handle large datasets, real-time processing, and generate actionable insights for team performance.",
+      "assignedTo": "gluttony",
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "MEDIUM",
+      "createdAt": "2026-02-08T06:22:00Z",
+      "updatedAt": "2026-02-08T06:22:00Z", 
+      "deadline": "2026-02-11T18:00:00Z",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "branch": "sin-gluttony/data-pipeline-005",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["data", "analytics", "pipeline", "insights"]
+    },
+    {
+      "id": "mission-006-sloth",
+      "title": "Automation and workflow optimization system",
+      "description": "Identify repetitive tasks across the team and build automated solutions. Create workflow optimization tools, task scheduling systems, and efficiency improvements.",
+      "assignedTo": "sloth", 
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "MEDIUM",
+      "createdAt": "2026-02-08T06:22:00Z",
+      "updatedAt": "2026-02-08T06:22:00Z",
+      "deadline": "2026-02-12T18:00:00Z",
+      "estimatedHours": 6,
+      "actualHours": 0,
+      "branch": "sin-sloth/automation-system-006",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["automation", "workflow", "optimization", "efficiency"]
+    }
+  ],
   "sins": {
     "pride": {
       "id": "1469854863994388552",
       "channel": "1469787515060883651",
       "branch": "sin-pride/main",
       "status": "ONLINE",
-      "lastHeartbeat": null,
-      "activeMissions": 0
+      "lastHeartbeat": "2026-02-08T06:22:00Z",
+      "activeMissions": 0,
+      "role": "Team Coordinator & Quality Control"
     },
     "wrath": {
       "id": "TBD",
       "channel": "TBD", 
       "branch": "sin-wrath/main",
-      "status": "PENDING_SETUP",
+      "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 0
+      "activeMissions": 1,
+      "role": "Error Monitoring & System Stability"
     },
     "greed": {
       "id": "TBD",
       "channel": "TBD",
       "branch": "sin-greed/main", 
-      "status": "PENDING_SETUP",
+      "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 0
+      "activeMissions": 1,
+      "role": "Resource Optimization & Performance"
     },
     "envy": {
       "id": "TBD",
       "channel": "TBD",
       "branch": "sin-envy/main",
-      "status": "PENDING_SETUP", 
+      "status": "DEPLOYED_AWAITING_ONLINE", 
       "lastHeartbeat": null,
-      "activeMissions": 0
+      "activeMissions": 1,
+      "role": "Competitive Analysis & Market Intelligence"
     },
     "lust": {
       "id": "TBD",
       "channel": "TBD",
       "branch": "sin-lust/main",
-      "status": "PENDING_SETUP",
+      "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 0
+      "activeMissions": 1,
+      "role": "UI/UX Design & User Engagement"
     },
     "gluttony": {
       "id": "TBD",
       "channel": "TBD", 
       "branch": "sin-gluttony/main",
-      "status": "PENDING_SETUP",
+      "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 0
+      "activeMissions": 1,
+      "role": "Data Processing & Analytics"
     },
     "sloth": {
       "id": "TBD",
       "channel": "TBD",
       "branch": "sin-sloth/main",
-      "status": "PENDING_SETUP",
+      "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 0
+      "activeMissions": 1,
+      "role": "Automation & Workflow Optimization"
     }
   },
   "templates": {
