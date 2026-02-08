@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "lastUpdate": null,
+    "version": "1.0",
+    "coordinator": "pride",
+    "totalMissions": 0
+  },
+  "missions": [],
+  "sins": {
+    "pride": {
+      "id": "1469854863994388552",
+      "channel": "1469787515060883651",
+      "branch": "sin-pride/main",
+      "status": "ONLINE",
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    },
+    "wrath": {
+      "id": "TBD",
+      "channel": "TBD", 
+      "branch": "sin-wrath/main",
+      "status": "PENDING_SETUP",
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    },
+    "greed": {
+      "id": "TBD",
+      "channel": "TBD",
+      "branch": "sin-greed/main", 
+      "status": "PENDING_SETUP",
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    },
+    "envy": {
+      "id": "TBD",
+      "channel": "TBD",
+      "branch": "sin-envy/main",
+      "status": "PENDING_SETUP", 
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    },
+    "lust": {
+      "id": "TBD",
+      "channel": "TBD",
+      "branch": "sin-lust/main",
+      "status": "PENDING_SETUP",
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    },
+    "gluttony": {
+      "id": "TBD",
+      "channel": "TBD", 
+      "branch": "sin-gluttony/main",
+      "status": "PENDING_SETUP",
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    },
+    "sloth": {
+      "id": "TBD",
+      "channel": "TBD",
+      "branch": "sin-sloth/main",
+      "status": "PENDING_SETUP",
+      "lastHeartbeat": null,
+      "activeMissions": 0
+    }
+  },
+  "templates": {
+    "mission": {
+      "id": "auto-generated UUID",
+      "title": "string - mission name",
+      "description": "string - detailed requirements", 
+      "assignedTo": "sin-name",
+      "assignerId": "discord_user_id",
+      "status": "PENDING|ACTIVE|STUCK|BLOCKED|REVIEW|COMPLETED|CANCELLED",
+      "priority": "CRITICAL|HIGH|MEDIUM|LOW",
+      "createdAt": "ISO timestamp",
+      "updatedAt": "ISO timestamp", 
+      "deadline": "ISO timestamp or null",
+      "estimatedHours": "number or null",
+      "actualHours": "number or null",
+      "branch": "git branch name",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["array", "of", "strings"]
+    }
+  }
+}
