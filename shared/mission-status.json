@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastUpdate": "2026-02-08T06:22:00Z",
-    "version": "1.0",
+    "lastUpdate": "2026-02-08T06:24:00Z",
+    "version": "1.1",
     "coordinator": "pride",
-    "totalMissions": 6
+    "totalMissions": 13
   },
   "missions": [
     {
@@ -119,6 +119,139 @@
       "blockers": [],
       "progressUpdates": [],
       "tags": ["automation", "workflow", "optimization", "efficiency"]
+    },
+    {
+      "id": "mission-007-digger-core",
+      "title": "DIGGER: Core Solana Program Development",
+      "description": "Complete the Anchor/Rust Solana program for Hole Digger game. Implement dig mechanics, SOL fee collection, item discovery system, and player state management. Deploy to devnet.",
+      "assignedTo": "pride",
+      "assignerId": "702612632384831539",
+      "status": "ACTIVE",
+      "priority": "CRITICAL", 
+      "createdAt": "2026-02-08T06:24:00Z",
+      "updatedAt": "2026-02-08T06:24:00Z",
+      "deadline": "2026-02-10T18:00:00Z",
+      "estimatedHours": 12,
+      "actualHours": 0,
+      "branch": "sin-pride/digger-core-007",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["solana", "anchor", "rust", "blockchain", "game", "critical"]
+    },
+    {
+      "id": "mission-008-digger-security",
+      "title": "DIGGER: Security Review & Audit",
+      "description": "Comprehensive security review of Solana program. Check for vulnerabilities, validate account constraints, review fee mechanisms, and ensure protection against common attacks.",
+      "assignedTo": "wrath",
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "CRITICAL",
+      "createdAt": "2026-02-08T06:24:00Z", 
+      "updatedAt": "2026-02-08T06:24:00Z",
+      "deadline": "2026-02-11T18:00:00Z",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "branch": "sin-wrath/digger-security-008",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["security", "audit", "solana", "smart-contracts"]
+    },
+    {
+      "id": "mission-009-digger-tokenomics", 
+      "title": "DIGGER: Tokenomics & Rewards System",
+      "description": "Design comprehensive tokenomics for rewards system. Define item rarity, NFT mechanics, treasury management, and sustainable economic model for the game.",
+      "assignedTo": "greed",
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "HIGH",
+      "createdAt": "2026-02-08T06:24:00Z",
+      "updatedAt": "2026-02-08T06:24:00Z", 
+      "deadline": "2026-02-11T18:00:00Z",
+      "estimatedHours": 10,
+      "actualHours": 0,
+      "branch": "sin-greed/digger-tokenomics-009",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["tokenomics", "economics", "nft", "rewards", "treasury"]
+    },
+    {
+      "id": "mission-010-digger-frontend",
+      "title": "DIGGER: React Frontend & UI/UX",
+      "description": "Build engaging React frontend with Solana wallet integration. Create beautiful digging interface, player stats, leaderboard, and responsive design. Focus on user engagement and addictive gameplay.",
+      "assignedTo": "lust",
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "HIGH",
+      "createdAt": "2026-02-08T06:24:00Z",
+      "updatedAt": "2026-02-08T06:24:00Z",
+      "deadline": "2026-02-12T18:00:00Z", 
+      "estimatedHours": 16,
+      "actualHours": 0,
+      "branch": "sin-lust/digger-frontend-010",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["react", "frontend", "ui", "ux", "wallet", "web3"]
+    },
+    {
+      "id": "mission-011-digger-analytics",
+      "title": "DIGGER: Leaderboard & Analytics System",
+      "description": "Build comprehensive leaderboard and analytics system. Track player stats, hole depths, items found, and create engaging competitive features. Real-time updates and social elements.",
+      "assignedTo": "gluttony", 
+      "assignerId": "702612632384831539",
+      "status": "PENDING",
+      "priority": "MEDIUM",
+      "createdAt": "2026-02-08T06:24:00Z",
+      "updatedAt": "2026-02-08T06:24:00Z",
+      "deadline": "2026-02-12T18:00:00Z",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "branch": "sin-gluttony/digger-analytics-011",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["analytics", "leaderboard", "stats", "social", "competition"]
+    },
+    {
+      "id": "mission-012-digger-competitive",
+      "title": "DIGGER: Competitive Analysis & Market Positioning",
+      "description": "Analyze other Web3 games, especially Solana-based ones. Identify unique differentiators, market positioning opportunities, and competitive advantages for Hole Digger.",
+      "assignedTo": "envy",
+      "assignerId": "702612632384831539", 
+      "status": "PENDING",
+      "priority": "LOW",
+      "createdAt": "2026-02-08T06:24:00Z",
+      "updatedAt": "2026-02-08T06:24:00Z",
+      "deadline": "2026-02-13T18:00:00Z",
+      "estimatedHours": 6,
+      "actualHours": 0,
+      "branch": "sin-envy/digger-competitive-012",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["competitive-analysis", "market", "web3", "games", "positioning"]
+    },
+    {
+      "id": "mission-013-digger-deployment", 
+      "title": "DIGGER: Deployment Automation & DevOps",
+      "description": "Create automated deployment pipeline for both Solana program and React frontend. Set up devnet/mainnet deployment scripts, CI/CD, and monitoring systems.",
+      "assignedTo": "sloth",
+      "assignerId": "702612632384831539",
+      "status": "PENDING", 
+      "priority": "MEDIUM",
+      "createdAt": "2026-02-08T06:24:00Z",
+      "updatedAt": "2026-02-08T06:24:00Z",
+      "deadline": "2026-02-14T18:00:00Z",
+      "estimatedHours": 8,
+      "actualHours": 0,
+      "branch": "sin-sloth/digger-deployment-013",
+      "commits": [],
+      "blockers": [],
+      "progressUpdates": [],
+      "tags": ["deployment", "devops", "automation", "ci-cd", "monitoring"]
     }
   ],
   "sins": {
@@ -127,9 +260,9 @@
       "channel": "1469787515060883651",
       "branch": "sin-pride/main",
       "status": "ONLINE",
-      "lastHeartbeat": "2026-02-08T06:22:00Z",
-      "activeMissions": 0,
-      "role": "Team Coordinator & Quality Control"
+      "lastHeartbeat": "2026-02-08T06:24:00Z",
+      "activeMissions": 1,
+      "role": "Team Coordinator & Digger Core Development"
     },
     "wrath": {
       "id": "TBD",
@@ -137,8 +270,8 @@
       "branch": "sin-wrath/main",
       "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 1,
-      "role": "Error Monitoring & System Stability"
+      "activeMissions": 2,
+      "role": "Error Monitoring & Digger Security Audit"
     },
     "greed": {
       "id": "TBD",
@@ -146,8 +279,8 @@
       "branch": "sin-greed/main", 
       "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 1,
-      "role": "Resource Optimization & Performance"
+      "activeMissions": 2,
+      "role": "Resource Optimization & Digger Tokenomics"
     },
     "envy": {
       "id": "TBD",
@@ -155,8 +288,8 @@
       "branch": "sin-envy/main",
       "status": "DEPLOYED_AWAITING_ONLINE", 
       "lastHeartbeat": null,
-      "activeMissions": 1,
-      "role": "Competitive Analysis & Market Intelligence"
+      "activeMissions": 2,
+      "role": "Competitive Analysis & Digger Market Research"
     },
     "lust": {
       "id": "TBD",
@@ -164,8 +297,8 @@
       "branch": "sin-lust/main",
       "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 1,
-      "role": "UI/UX Design & User Engagement"
+      "activeMissions": 2,
+      "role": "UI/UX Design & Digger Frontend Development"
     },
     "gluttony": {
       "id": "TBD",
@@ -173,8 +306,8 @@
       "branch": "sin-gluttony/main",
       "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 1,
-      "role": "Data Processing & Analytics"
+      "activeMissions": 2,
+      "role": "Data Analytics & Digger Leaderboard System"
     },
     "sloth": {
       "id": "TBD",
@@ -182,8 +315,8 @@
       "branch": "sin-sloth/main",
       "status": "DEPLOYED_AWAITING_ONLINE",
       "lastHeartbeat": null,
-      "activeMissions": 1,
-      "role": "Automation & Workflow Optimization"
+      "activeMissions": 2,
+      "role": "Automation & Digger Deployment Pipeline"
     }
   },
   "templates": {
